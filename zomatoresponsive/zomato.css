@@ -1,0 +1,144 @@
+video{
+    
+            position: fixed;
+            right:0;
+            bottom: 0;
+            height: 100%;
+            width:100%;
+            object-fit:fill;
+            z-index: 0;
+}
+.content{
+    position: fixed;
+    top: 250px;
+    left: 380px;
+    display: flex;
+    flex-direction: column;
+color: rgb(249, 240, 239);
+
+  justify-content: center;
+align-items: center;
+    z-index: 2;
+    text-align: center;
+    font-size: 30px;
+}
+.buttons{
+    
+    
+    
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 30px;
+}
+button:hover{
+    transition: .15s;
+    scale: 1.2;
+}
+button{
+    background-color: #0a0909;
+    color: aliceblue;
+    border-radius: 8px;
+    border-color: rgb(249, 240, 239);
+    border-style:ridge;
+    width: 150px;
+    height:45px;
+    
+}
+video{
+    filter:  brightness(50%);
+    
+}
+@media (min-width:375px){
+    video{
+       
+            object-fit:fill;
+    }
+    .content{
+    position: fixed;
+    top: 550px;
+    left: 5px;
+    font-size: 20px;}
+}
+
+@media (min-width:768px){
+    video{
+       
+            object-fit:fill;
+    }
+    .content{
+    position: fixed;
+    top: 550px;
+    left: 90px;
+    font-size: 35px;}
+}
+@media (min-width:912px){
+    video{
+       
+            object-fit:fill;
+    }
+    .content{
+    position: fixed;
+    top: 450px;
+    left: 200px;
+    font-size: 30px;}
+}
+
+@media (min-width:1023px){
+    video{
+       
+            object-fit:fill;
+    }
+    .content{
+    position: fixed;
+    top: 350px;
+    left: 350px;
+    font-size: 20px;}
+}
+
+
+@media (min-width:1280px){
+    video{
+       
+            object-fit:fill;
+    }
+    .content{
+    position: fixed;
+    top: 450px;
+    left: 360px;
+    font-size: 30px;}
+}
+@media (min-width:1405px){
+    video{
+       
+            object-fit:fill;
+    }
+    .content{
+    position: fixed;
+    top: 450px;
+    left: 450px;
+    font-size: 30px;}
+}
+@media (min-width:1686px){
+    video{
+       
+            object-fit:fill;
+    }
+    .content{
+    position: fixed;
+    top: 550px;
+    left: 500px;
+    font-size: 50px;}
+}
+
+@media (min-width:1756px){
+    video{
+       
+            object-fit:fill;
+    }
+    .content{
+    position: fixed;
+    top: 550px;
+    left: 500px;
+    font-size: 50px;}
+}
